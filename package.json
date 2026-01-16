@@ -1,0 +1,32 @@
+{
+  "name": "smartnutri",
+  "version": "1.0.0",
+  "description": "Умная платформа для составления планов питания",
+  "main": "server/src/server.js",
+  "scripts": {
+    "start": "node server/src/server.js",
+    "dev": "concurrently \"npm run dev:client\" \"npm run dev:server\"",
+    "dev:client": "cd client && npm run dev",
+    "dev:server": "cd server && npm run dev",
+    "build": "npm run build:client && npm run build:server",
+    "build:client": "cd client && npm run build",
+    "build:server": "cd server && npm run build",
+    "install-all": "npm install && cd client && npm install && cd ../server && npm install",
+    "db:setup": "node server/scripts/setup-database.js",
+    "lint": "eslint .",
+    "test": "jest"
+  },
+  "keywords": [
+    "nutrition",
+    "fitness",
+    "meal-plan",
+    "health",
+    "diet"
+  ],
+  "author": "SmartNutri Team",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.0",
+    "nodemon": "^3.0.1"
+  }
+}
