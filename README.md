@@ -12,3 +12,4 @@
 git clone https://github.com/╨▓╨░╤И-╨╗╨╛╨│╨╕╨╜/smartnutri.git
 cd smartnutri
 "# Новые изменения" 
+# Новые изменения 
