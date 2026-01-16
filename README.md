@@ -11,3 +11,4 @@
 ```bash
 git clone https://github.com/–≤–∞—à-–ª–æ–≥–∏–Ω/smartnutri.git
 cd smartnutri
+"# çÆ¢Î• ®ß¨•≠•≠®Ô" 
